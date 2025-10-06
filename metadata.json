@@ -1,0 +1,5 @@
+{
+  "name": "FacturaIA: AI Invoice Manager",
+  "description": "An intelligent invoice management application that uses AI to extract data from invoices, provides analytics, and offers financial insights through a chatbot.",
+  "requestFramePermissions": []
+}
